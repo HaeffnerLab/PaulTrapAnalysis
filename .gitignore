@@ -4,3 +4,4 @@
 build/*
 **/__pycache__/
 *.pkl
+trap_output_files/vtks.zip
